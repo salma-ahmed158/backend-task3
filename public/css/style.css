@@ -29,7 +29,10 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
-    background: linear-gradient(135deg , #4facfe , #5c5c5c);
+    /* background: linear-gradient(135deg , #4facfe , #5c5c5c); */
+        background: url('/images/main.jpg') no-repeat center center fixed;
+    background-size: cover;
+
     transition:  0.5s ease;
 }
 .header h2{

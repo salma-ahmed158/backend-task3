@@ -15,5 +15,13 @@
     "hbs": "^4.2.0",
     "request": "^2.88.2",
     "yargs": "^18.0.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/salma-ahmed158/backend-task3.git"
+  },
+  "bugs": {
+    "url": "https://github.com/salma-ahmed158/backend-task3/issues"
+  },
+  "homepage": "https://github.com/salma-ahmed158/backend-task3#readme"
 }
